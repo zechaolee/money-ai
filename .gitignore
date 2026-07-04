@@ -1,0 +1,35 @@
+# Flutter build output
+.dart_tool/
+build/
+*.apk
+*.aab
+*.ipa
+*.app
+
+# IDE
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Flutter-specific
+.flutter-plugins
+.flutter-plugins-dependencies
+*.lock
+pubspec.lock
+
+# Generated files (if using build_runner in future)
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# Env / secrets
+.env
+.env.*
+*.key
+*.jks
